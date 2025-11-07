@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Lunch - Куда пойти поесть?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ Random Lunch</h1>
+            <p>Не можете решить куда пойти поесть? Давайте выберем случайно!</p>
+        </header>
+
+        <main>
+            <!-- Форма добавления места -->
+            <div class="add-place">
+                <h2>Добавить место</h2>
+                <div class="input-group">
+                    <input type="text" id="placeName" placeholder="Название места (например, Пиццерия)">
+                    <input type="text" id="placeType" placeholder="Тип кухни (например, итальянская)">
+                    <button onclick="addPlace()">Добавить</button>
+                </div>
+            </div>
+
+            <!-- Список мест -->
+            <div class="places-list">
+                <h2>Список мест</h2>
+                <div id="placesContainer" class="places-container">
+                    <!-- Места будут добавляться сюда -->
+                </div>
+            </div>
+
+            <!-- Колесо выбора -->
+            <div class="wheel-section">
+                <h2>Крутите колесо!</h2>
+                <div class="wheel-container">
+                    <div class="wheel" id="wheel">
+                        <div class="wheel-center"></div>
+                    </div>
+                    <button class="spin-btn" onclick="spinWheel()">🎯 Крутить!</button>
+                </div>
+                
+                <div class="result" id="result">
+                    <!-- Результат появится здесь -->
+                </div>
+            </div>
+
+            <!-- Статистика -->
+            <div class="stats">
+                <h2>Статистика</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-number" id="totalPlaces">0</span>
+                        <span class="stat-label">Всего мест</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" id="lastChoice">-</span>
+                        <span class="stat-label">Последний выбор</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" id="timesUsed">0</span>
+                        <span class="stat-label">Раз использовано</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Сделано с ❤️ для тех, кто не может выбрать куда пойти</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
